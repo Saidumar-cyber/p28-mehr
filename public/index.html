@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mehr — Xayriya portali</title>
+    <link rel="icon" href="./assets/logo.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="#home"
+          ><img src="./assets/logo.svg" alt="" />Mehr</a
+        >
+        <nav>
+          <a href="#needs">Ehtiyojlar</a><a href="#mine">Yordamlarim</a
+          ><button data-act="about">Fond haqida</button>
+        </nav>
+        <a href="#admin" class="btn white" id="admin"
+          ><i data-icon="user-round"></i>Koordinator</a
+        >
+        <button data-act="menu" class="mobile" aria-label="Menyu">
+          <i data-icon="menu"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="home">
+        <section class="hero">
+          <div class="wrap">
+            <div class="intro">
+              <h1>Mehr ulashing,<br /><em>umid uyg‘oting.</em></h1>
+              <p>
+                Ehtiyojmand oilalar uchun zarur buyumlarni toping va o‘z
+                yordamingizni taklif qiling.
+              </p>
+              <div class="row actions">
+                <a class="btn" href="#needs"
+                  ><i data-icon="heart"></i>Yordam berish</a
+                ><button data-act="how">
+                  <i data-icon="circle-play"></i>Qanday ishlaydi?
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="wrap section" id="needs">
+          <div class="row bar">
+            <h2>Faol ehtiyojlar <span id="total"></span></h2>
+            <div class="row filters">
+              <label class="control"
+                ><i data-icon="search"></i
+                ><input
+                  id="search"
+                  type="search"
+                  placeholder="Qidirish..."
+                  aria-label="Qidirish"
+              /></label>
+              <label class="control"
+                ><i data-icon="list-filter"></i
+                ><select id="category" aria-label="Toifa"></select
+                ><i data-icon="chevron-down"></i
+              ></label>
+            </div>
+          </div>
+          <div class="grid" id="cards"></div>
+        </section>
+      </div>
+      <section class="wrap section" id="office" hidden></section>
+    </main>
+    <footer>
+      <div class="wrap row">
+        <a class="brand" href="#home"
+          ><img src="assets/logo.svg" alt="" />Mehr</a
+        ><span>© 2026 Mehr xayriya fondi · O‘quv loyihasi</span
+        ><button data-act="how">Qanday ishlaydi?</button>
+      </div>
+    </footer>
+    <dialog aria-labelledby="heading"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
